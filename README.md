@@ -77,8 +77,8 @@ spring:
       resourceserver:
         jwt:
           # Tenant-based issuer (v2.0 endpoint)
-          issuer-uri: https://sts.windows.net/ee2fc0c6-4a49-4dfe-bcd0-a9b735f30129/
-          audiences: api://393bd73e-ac09-4f31-a723-f4e981a027ce
+          issuer-uri: https://sts.windows.net/<TENANT_ID>/
+          audiences: api://<CLIENT_ID>
 ```
 
 ### 3. Security Configuration
